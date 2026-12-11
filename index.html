@@ -116,4 +116,5 @@ $('shareBtn').onclick=async()=>{const status=$('shareStatus');status.textContent
 if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({title:'Merry Christmas!',text,files:[file]});status.textContent='Your card is ready to share!'}else{let url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Christmas-Wish.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);status.textContent='Card image saved and greeting text copied. Attach the image in your chat.'}else status.textContent='Card image saved. Attach it in your chat to share.'}
 }catch(e){if(e.name==='AbortError'){status.textContent='Share cancelled.'}else{status.textContent='Sharing is unavailable here. Use Save Card instead.'}}};
 </script>
-</body></html>
+</body>
+</html>
