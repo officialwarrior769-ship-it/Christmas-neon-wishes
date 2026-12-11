@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b1b">
+<title>Christmas Neon Wishes</title>
+<style>
+:root{--bg:#070a18;--panel:#10152b;--cyan:#54f7ff;--pink:#ff4bd8;--green:#6dffb1;--gold:#ffe7a0}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(ellipse at 15% 10%,#182c55 0,transparent 35%),radial-gradient(ellipse at 90% 85%,#351448 0,transparent 34%),#070a18;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.flake{position:absolute;top:-30px;color:#fff;opacity:.8;text-shadow:0 0 12px #fff;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px 15px}.shell{width:min(760px,100%);text-align:center}.brand{font-size:12px;letter-spacing:5px;text-transform:uppercase;color:#a8c7ff;margin-bottom:14px}.step{display:none;animation:rise .7s ease both}.step.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2.4rem,8vw,4.8rem);line-height:1.05;margin:8px 0 14px;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,var(--cyan),#fff,var(--pink),var(--gold));background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}@keyframes shine{to{background-position:250% center}}
+.lead{color:#bac7e5;line-height:1.7;margin:0 auto 28px;max-width:540px}.glass{background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid #ffffff24;border-radius:25px;padding:clamp(22px,5vw,38px);box-shadow:0 24px 70px #0008,inset 0 1px #ffffff20;backdrop-filter:blur(18px);max-width:540px;margin:0 auto}
+label.field-label{display:block;text-align:left;color:#dce8ff;font-size:13px;margin:0 0 9px 4px}.text-input{width:100%;padding:17px 18px;border:1px solid #62749d;border-radius:14px;background:#080e21;color:#fff;font-size:17px;outline:none;transition:.25s}.text-input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #54f7ff20,0 0 22px #54f7ff30}
+.btn{border:0;border-radius:14px;padding:15px 24px;font-weight:800;font-size:15px;cursor:pointer;color:#07101d;background:linear-gradient(100deg,var(--cyan),#9affd2);box-shadow:0 8px 26px #54f7ff30;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:#ffffff10;color:#eaf2ff;border:1px solid #ffffff35;box-shadow:none}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.upload-box{border:2px dashed #6b83b6;border-radius:20px;padding:28px 18px;background:#080e21;cursor:pointer;transition:.25s}.upload-box:hover{border-color:var(--cyan);background:#54f7ff0b}.upload-icon{font-size:42px;margin-bottom:10px}.upload-box strong{display:block;margin-bottom:6px}.muted{color:#9eaccb;font-size:13px}.preview{display:none;max-width:180px;max-height:180px;object-fit:cover;border-radius:16px;border:2px solid var(--cyan);box-shadow:0 0 25px #54f7ff55;margin:16px auto 0}.preview.show{display:block}input[type=file]{display:none}
+.progress{display:flex;justify-content:center;gap:9px;margin:0 0 25px}.dot{width:9px;height:9px;border-radius:20px;background:#3b4564}.dot.on{width:28px;background:linear-gradient(90deg,var(--cyan),var(--pink));box-shadow:0 0 15px #54f7ff}
+.card-wrap{perspective:1400px;margin:28px auto 22px;max-width:560px}.neon-card{position:relative;isolation:isolate;overflow:hidden;min-height:490px;border-radius:26px;padding:25px 24px 28px;background:linear-gradient(145deg,#0b1830,#15102b 55%,#071d25);box-shadow:0 0 12px #54f7ff80,0 0 32px #ff4bd866,0 0 75px #54f7ff30;animation:cardGlow 4s linear infinite alternate;transform-style:preserve-3d}@keyframes cardGlow{0%{box-shadow:0 0 12px #54f7ff90,0 0 32px #ff4bd866,0 0 75px #54f7ff30}50%{box-shadow:0 0 18px #ff4bd8,0 0 42px #54f7ff99,0 0 85px #ff4bd855}100%{box-shadow:0 0 18px #6dffb1,0 0 40px #ffe7a0aa,0 0 85px #6dffb155}}
+.neon-card:before{content:"";position:absolute;inset:7px;border-radius:20px;border:2px solid transparent;background:linear-gradient(120deg,var(--cyan),var(--pink),var(--gold),var(--green),var(--cyan)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:-1;animation:shine 5s linear infinite}
+.card-sparkles{font-size:22px;letter-spacing:13px;color:var(--gold);text-shadow:0 0 15px var(--gold);margin:4px 0 12px}.card-photo-frame{width:150px;height:150px;margin:0 auto 17px;padding:4px;border-radius:50%;background:conic-gradient(var(--cyan),var(--pink),var(--gold),var(--green),var(--cyan));box-shadow:0 0 20px #54f7ff99,0 0 36px #ff4bd855}.card-photo{width:100%;height:100%;object-fit:cover;border-radius:50%;background:#1b2844}.card-name{font-size:clamp(1.8rem,6vw,2.6rem);margin:5px 0 10px;overflow-wrap:anywhere;color:#fff;text-shadow:0 0 8px var(--cyan),0 0 18px var(--pink)}.merry{font-size:clamp(2.1rem,7vw,3.5rem);line-height:1.08;font-weight:1000;letter-spacing:-1px;margin:8px 0 12px;background:linear-gradient(90deg,#fff,var(--cyan),var(--pink),var(--gold),#fff);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 9px #54f7ff99);animation:shine 4s linear infinite}.wish-line{font-size:15px;line-height:1.7;color:#e5edff;max-width:420px;margin:0 auto}.bless{font-size:13px;line-height:1.7;color:#c2d2ed;margin:13px auto 0;max-width:430px}.signature{margin-top:17px;color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;text-shadow:0 0 12px #ffe7a0}
+.card-bottom{font-size:20px;letter-spacing:12px;margin-top:15px;color:#fff;text-shadow:0 0 12px var(--cyan)}
+.note{font-size:12px;color:#aab8d7;margin-top:12px}.share-status{min-height:22px;color:var(--green);font-size:13px;margin-top:10px}
+@media(max-width:480px){main{padding:22px 12px}.neon-card{min-height:455px;padding:22px 16px}.card-photo-frame{width:126px;height:126px}.glass{padding:22px 17px}.actions .btn{flex:1;min-width:135px}}
+</style>
+</head>
+<body>
+<div id="snow"></div>
+<main><div class="shell">
+  <div class="brand">✦ Christmas magic studio ✦</div>
+  <div class="progress" aria-label="Steps"><span class="dot on" id="dot1"></span><span class="dot" id="dot2"></span><span class="dot" id="dot3"></span></div>
+
+  <section class="step active" id="step1">
+    <h1 class="gradient">Make a little<br>Christmas magic</h1>
+    <p class="lead">Start with your name. We'll create a glowing Christmas greeting card just for you.</p>
+    <div class="glass">
+      <label class="field-label" for="personName">What name should appear on the card?</label>
+      <input class="text-input" id="personName" maxlength="28" placeholder="Enter your name..." autocomplete="name">
+      <div class="actions"><button class="btn" id="toPhoto">Continue ✨</button></div>
+    </div>
+  </section>
+
+  <section class="step" id="step2">
+    <h1 class="gradient">Add your photo</h1>
+    <p class="lead">Choose a favourite photo. It will appear in a glowing frame on your personal Christmas card.</p>
+    <div class="glass">
+      <label class="upload-box" for="photoInput">
+        <div class="upload-icon">📸</div><strong>Upload your photo</strong>
+        <span class="muted">Tap here to choose an image from your device</span>
+        <img class="preview" id="photoPreview" alt="Your uploaded photo preview">
+      </label>
+      <input type="file" id="photoInput" accept="image/*">
+      <div class="actions">
+        <button class="btn secondary" id="backName">← Back</button>
+        <button class="btn" id="createCard">Create my card 🎄</button>
+      </div>
+      <p class="muted" style="margin:14px 0 0">Your photo stays on your device; it is not uploaded to a server.</p>
+    </div>
+  </section>
+
+  <section class="step" id="step3">
+    <h1 class="gradient">Your Christmas wish</h1>
+    <p class="lead">A little sparkle, a lot of love — your personalised neon Christmas card is ready.</p>
+    <div class="card-wrap">
+      <article class="neon-card" id="christmasCard">
+        <div class="card-sparkles">✦ ❄ ✦</div>
+        <div class="card-photo-frame"><img class="card-photo" id="cardPhoto" alt="Personal Christmas card photo"></div>
+        <div class="muted" style="letter-spacing:4px;text-transform:uppercase">A special wish for</div>
+        <h2 class="card-name" id="cardName">Your Name</h2>
+        <div class="merry">Merry<br>Christmas!</div>
+        <p class="wish-line">May your days be merry, your heart be light, and your home be filled with love and laughter.</p>
+        <p class="bless">Wishing you and your family peace, good health, happiness and beautiful blessings throughout the year. May every dream find its way to you. 🎅</p>
+        <div class="signature">Best Christmas Wishes</div>
+        <div class="card-bottom">✧ ❄ ✧</div>
+      </article>
+    </div>
+    <div class="actions">
+      <button class="btn" id="shareBtn">↗ Share Christmas Card</button>
+      <button class="btn secondary" id="downloadBtn">↓ Save Card</button>
+      <button class="btn secondary" id="startAgain">Create another</button>
+    </div>
+    <div class="share-status" id="shareStatus" aria-live="polite"></div>
+    <p class="note">Tip: Share opens your device's share menu when supported. Otherwise, save the card image and share it anywhere.</p>
+  </section>
+</div></main>
+<script>
+const $=id=>document.getElementById(id);
+const snow=$('snow');
+for(let i=0;i<65;i++){let f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'✦';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*16)+'s';snow.appendChild(f)}
+let photoData='';
+function showStep(n){[1,2,3].forEach(i=>{$('step'+i).classList.toggle('active',i===n);$('dot'+i).classList.toggle('on',i<=n)});window.scrollTo({top:0,behavior:'smooth'})}
+$('toPhoto').onclick=()=>{let n=$('personName').value.trim();if(!n){$('personName').focus();$('personName').style.borderColor='#ff4bd8';return}$('personName').style.borderColor='';showStep(2)};
+$('backName').onclick=()=>showStep(1);
+$('photoInput').onchange=e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('Please choose an image file.');return}if(file.size>12*1024*1024){alert('Please choose a photo smaller than 12 MB.');e.target.value='';return}const reader=new FileReader();reader.onload=()=>{photoData=reader.result;$('photoPreview').src=photoData;$('photoPreview').classList.add('show')};reader.readAsDataURL(file)};
+$('createCard').onclick=()=>{if(!photoData){alert('Please upload your photo first.');return}$('cardName').textContent=$('personName').value.trim();$('cardPhoto').src=photoData;showStep(3)};
+$('startAgain').onclick=()=>{photoData='';$('photoInput').value='';$('photoPreview').src='';$('photoPreview').classList.remove('show');$('shareStatus').textContent='';showStep(1)};
+function roundedRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+async function renderCardBlob(){const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const ctx=c.getContext('2d');
+let g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#081a35');g.addColorStop(.55,'#1b1035');g.addColorStop(1,'#06272c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+const glow=(x,y,r,color)=>{let a=ctx.createRadialGradient(x,y,0,x,y,r);a.addColorStop(0,color);a.addColorStop(1,'transparent');ctx.fillStyle=a;ctx.fillRect(0,0,W,H)};glow(100,100,500,'rgba(84,247,255,.22)');glow(1000,1200,550,'rgba(255,75,216,.2)');
+roundedRect(ctx,28,28,W-56,H-56,38);ctx.strokeStyle='#54f7ff';ctx.lineWidth=7;ctx.shadowColor='#54f7ff';ctx.shadowBlur=30;ctx.stroke();ctx.shadowColor='#ff4bd8';ctx.strokeStyle='#ff4bd8';ctx.lineWidth=3;ctx.shadowBlur=35;roundedRect(ctx,43,43,W-86,H-86,30);ctx.stroke();ctx.shadowBlur=0;
+ctx.textAlign='center';ctx.fillStyle='#ffe7a0';ctx.font='bold 35px Arial';ctx.fillText('✦  ❄  ✦',W/2,115);
+const img=new Image();img.src=photoData;await new Promise((res,rej)=>{img.onload=res;img.onerror=rej});
+let cx=W/2,cy=355,r=150;ctx.save();ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.clip();let scale=Math.max(2*r/img.width,2*r/img.height),iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,cx-iw/2,cy-ih/2,iw,ih);ctx.restore();
+ctx.beginPath();ctx.arc(cx,cy,r+7,0,Math.PI*2);ctx.strokeStyle='#54f7ff';ctx.lineWidth=10;ctx.shadowColor='#54f7ff';ctx.shadowBlur=28;ctx.stroke();ctx.shadowBlur=0;
+ctx.fillStyle='#c8d9f7';ctx.font='24px Arial';ctx.fillText('A SPECIAL WISH FOR',W/2,590);
+ctx.fillStyle='#fff';ctx.shadowColor='#54f7ff';ctx.shadowBlur=22;ctx.font='bold 76px Arial';ctx.fillText($('personName').value.trim(),W/2,680,900);ctx.shadowBlur=0;
+let mg=ctx.createLinearGradient(80,0,W-80,0);mg.addColorStop(0,'#fff');mg.addColorStop(.3,'#54f7ff');mg.addColorStop(.65,'#ff4bd8');mg.addColorStop(1,'#ffe7a0');ctx.fillStyle=mg;ctx.shadowColor='#54f7ff';ctx.shadowBlur=25;ctx.font='bold 112px Arial';ctx.fillText('Merry',W/2,835);ctx.fillText('Christmas!',W/2,955);ctx.shadowBlur=0;
+ctx.fillStyle='#e6efff';ctx.font='30px Arial';ctx.fillText('May your days be merry, your heart be light,',W/2,1040);ctx.fillText('and your home be filled with love and laughter.',W/2,1085);
+ctx.fillStyle='#c6d5f0';ctx.font='25px Arial';ctx.fillText('Wishing you peace, good health, happiness',W/2,1150);ctx.fillText('and beautiful blessings throughout the year.',W/2,1190);
+ctx.fillStyle='#ffe7a0';ctx.font='bold 28px Arial';ctx.letterSpacing='6px';ctx.fillText('BEST CHRISTMAS WISHES',W/2,1270);
+return await new Promise(resolve=>c.toBlob(resolve,'image/png'))}
+async function saveCard(){return await renderCardBlob()}
+$('downloadBtn').onclick=async()=>{try{let blob=await saveCard();let url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Merry-Christmas-'+$('personName').value.trim().replace(/[^a-z0-9-_]/gi,'-')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);$('shareStatus').textContent='Your Christmas card image has been saved.'}catch(e){$('shareStatus').textContent='Could not create the card image. Please try again.'}};
+$('shareBtn').onclick=async()=>{const status=$('shareStatus');status.textContent='Preparing your Christmas card…';try{const blob=await saveCard(),file=new File([blob],'Christmas-Wish.png',{type:'image/png'}),text='Merry Christmas, '+$('personName').value.trim()+'! 🎄 Best Christmas Wishes. May your days be filled with love, joy and blessings.';
+if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({title:'Merry Christmas!',text,files:[file]});status.textContent='Your card is ready to share!'}else{let url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Christmas-Wish.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);status.textContent='Card image saved and greeting text copied. Attach the image in your chat.'}else status.textContent='Card image saved. Attach it in your chat to share.'}
+}catch(e){if(e.name==='AbortError'){status.textContent='Share cancelled.'}else{status.textContent='Sharing is unavailable here. Use Save Card instead.'}}};
+</script>
+</body></html>
